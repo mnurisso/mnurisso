@@ -34,7 +34,7 @@
 <!-- CONTRIBUTIONS:START -->
 | Repo | What it is | Role | My commits | My merged PRs |
 |---|---|---|---:|---:|
-| [AQUA](https://github.com/DestinE-Climate-DT/AQUA) | Core framework for evaluating high-resolution climate models | Main developer | 4,484 | 525 |
+| [AQUA](https://github.com/DestinE-Climate-DT/AQUA) | Core framework for evaluating high-resolution climate models | Main developer | 4,486 | 528 |
 | [AQUA-diagnostics](https://github.com/DestinE-Climate-DT/AQUA-diagnostics) | Diagnostic suite for online monitoring of ClimateDT simulations | Main contributor | 277 | 24 |
 | [Climate-DT-catalog](https://github.com/DestinE-Climate-DT/Climate-DT-catalog) | Catalog describing the ClimateDT simulations for AQUA | Main contributor | 542 | 97 |
 | [smmregrid](https://github.com/jhardenberg/smmregrid) | Compact regridder using sparse matrix multiplication, used by AQUA | Contributor | 2 | 1 |
